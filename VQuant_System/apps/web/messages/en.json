@@ -1,0 +1,17 @@
+{
+    "Navbar": {
+        "markets": "Inter-market",
+        "orderflow": "Order Flow",
+        "vsystem": "V-System (Quant)",
+        "workstation": "Workstation",
+        "fund": "V-Capital Portfolio",
+        "login": "Sign In"
+    },
+    "Hero": {
+        "titleStart": "Data Platform",
+        "titleEnd": "Inter-market & Order Flow",
+        "description": "First in Vietnam. Advanced stock analysis system for intelligent investors.",
+        "btnPrimary": "View Chart",
+        "btnSecondary": "Learn More"
+    }
+}

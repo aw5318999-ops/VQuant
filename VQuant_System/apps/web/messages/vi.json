@@ -1,0 +1,17 @@
+{
+    "Navbar": {
+        "markets": "Liên thị trường",
+        "orderflow": "Dòng tiền (Order Flow)",
+        "vsystem": "V-System (Định lượng)",
+        "workstation": "Workstation",
+        "fund": "Danh mục V-Capital",
+        "login": "Đăng nhập"
+    },
+    "Hero": {
+        "titleStart": "Nền tảng Dữ liệu",
+        "titleEnd": "Liên thị trường & Order Flow",
+        "description": "Đầu tiên tại Việt Nam. Hệ thống phân tích dữ liệu chứng khoán chuyên sâu dành cho nhà đầu tư thông minh.",
+        "btnPrimary": "Xem biểu đồ",
+        "btnSecondary": "Tìm hiểu thêm"
+    }
+}

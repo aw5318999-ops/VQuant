@@ -1,0 +1,17 @@
+{
+    "Navbar": {
+        "markets": "跨市场",
+        "orderflow": "资金流 (Order Flow)",
+        "vsystem": "V-System (量化)",
+        "workstation": "工作站",
+        "fund": "V-Capital 组合",
+        "login": "登录"
+    },
+    "Hero": {
+        "titleStart": "数据平台",
+        "titleEnd": "跨市场 & 资金流",
+        "description": "越南首家。专为智能投资者打造的高级股票分析系统。",
+        "btnPrimary": "查看图表",
+        "btnSecondary": "了解更多"
+    }
+}
