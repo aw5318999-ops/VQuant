@@ -1,4 +1,4 @@
-import { db, users, symbols, quotes } from './db';
+import { db, users, symbols, quotes } from './index';
 import { eq } from 'drizzle-orm';
 import 'dotenv/config';
 

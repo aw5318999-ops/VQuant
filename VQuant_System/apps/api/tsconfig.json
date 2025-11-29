@@ -2,6 +2,7 @@
   "extends": "../../tsconfig.base.json",
   "compilerOptions": {
     "module": "commonjs",
+    "moduleResolution": "node",
     "declaration": true,
     "removeComments": true,
     "emitDecoratorMetadata": true,
@@ -19,14 +20,27 @@
     "forceConsistentCasingInFileNames": false,
     "noFallthroughCasesInSwitch": false,
     "paths": {
-      "@/*": ["./src/*"],
-      "@vquant/types": ["../../packages/types/src"],
-      "@vquant/core": ["../../packages/core/src"],
-      "@vquant/config": ["../../packages/config/src"]
+      "@/*": [
+        "./src/*"
+      ],
+      "@vquant/types": [
+        "../../packages/types/src"
+      ],
+      "@vquant/core": [
+        "../../packages/core/src"
+      ],
+      "@vquant/config": [
+        "../../packages/config/src"
+      ]
     }
   },
-  "include": ["src/**/*"],
-  "exclude": ["node_modules", "dist", "test", "**/*spec.ts"]
+  "include": [
+    "src/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "test",
+    "**/*spec.ts"
+  ]
 }
-
-
