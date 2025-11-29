@@ -37,47 +37,47 @@ export function Navbar({ locale }: NavbarProps) {
       {
         title: 'Thị trường',
         items: [
-          { label: 'Tổng quan Vĩ mô', href: '#' },
-          { label: 'Dòng tiền Ngành', href: '#' },
-          { label: 'Sự kiện Kinh tế', href: '#' },
-          { label: 'Top Biến động', href: '#' },
+          { label: 'Tổng quan Vĩ mô', href: '/market/overview' },
+          { label: 'Dòng tiền Ngành', href: '/market/sectors' },
+          { label: 'Sự kiện Kinh tế', href: '/market/events' },
+          { label: 'Top Biến động', href: '/market/movers' },
         ],
       },
       {
         title: 'Dòng tiền (Order Flow)',
         items: [
           { label: 'Footprint Chart', href: '/order-flow/footprint' },
-          { label: 'Market Profile (TPO)', href: '#' },
-          { label: 'Liquidity Heatmap', href: '#' },
-          { label: 'Shark Log (Lệnh Cá mập)', href: '#' },
-          { label: 'Phái sinh & Option', href: '#' },
+          { label: 'Market Profile (TPO)', href: '/order-flow/market-profile' },
+          { label: 'Liquidity Heatmap', href: '/order-flow/heatmap' },
+          { label: 'Shark Log (Lệnh Cá mập)', href: '/order-flow/shark-log' },
+          { label: 'Phái sinh & Option', href: '/order-flow/derivatives' },
         ],
       },
       {
         title: 'Phân tích Doanh nghiệp',
         items: [
-          { label: 'Hồ sơ doanh nghiệp', href: '#' },
-          { label: 'V-Score & Định giá (Chấm điểm)', href: '#' },
-          { label: 'VQuant AI Insight (Bộ não phân tích)', href: '#' },
-          { label: 'Báo cáo Tài chính (Visualized)', href: '#' },
-          { label: 'Mạng lưới Cổ đông (Mindmap)', href: '#' },
+          { label: 'Hồ sơ 360', href: '/analysis/profile' },
+          { label: 'V-Score & Định giá', href: '/analysis/v-score' },
+          { label: 'VQuant AI Insight', href: '/analysis/ai-insight' },
+          { label: 'Báo cáo Tài chính', href: '/analysis/financials' },
+          { label: 'Mạng lưới Cổ đông', href: '/analysis/ownership' },
         ],
         highlight: true,
       },
       {
         title: 'Bộ lọc & Biểu đồ',
         items: [
-          { label: 'Biểu đồ Kỹ thuật', href: '#' },
-          { label: 'Bộ lọc Cổ phiếu (Screener)', href: '#' },
-          { label: 'Cảnh báo Tín hiệu', href: '#' },
+          { label: 'Biểu đồ Kỹ thuật', href: '/tools/chart' },
+          { label: 'Bộ lọc Cổ phiếu (Screener)', href: '/tools/screener' },
+          { label: 'Cảnh báo Tín hiệu', href: '/tools/alerts' },
         ],
       },
       {
         title: 'Danh mục V-Capital',
         items: [
-          { label: 'Hiệu suất Quỹ', href: '#' },
-          { label: 'Danh mục Đầu tư', href: '#' },
-          { label: 'Báo cáo Chiến lược', href: '#' },
+          { label: 'Hiệu suất Quỹ', href: '/fund/performance' },
+          { label: 'Danh mục Đầu tư', href: '/fund/portfolio' },
+          { label: 'Báo cáo Chiến lược', href: '/fund/reports' },
         ],
       },
     ],
@@ -157,9 +157,9 @@ export function Navbar({ locale }: NavbarProps) {
             </div>
           </div>
 
-          <button className="hidden h-9 items-center rounded-md bg-slate-900 px-4 text-sm font-semibold text-white transition-colors hover:bg-slate-800 dark:bg-white dark:text-slate-900 md:inline-flex">
+          <Link href="/login" className="hidden h-9 items-center rounded-md bg-slate-900 px-4 text-sm font-semibold text-white transition-colors hover:bg-slate-800 dark:bg-white dark:text-slate-900 md:inline-flex">
             {t('login')}
-          </button>
+          </Link>
         </div>
       </div>
     </nav>
